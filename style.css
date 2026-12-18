@@ -96,3 +96,7 @@ body {
     text-align: center;
   }
 }
+.project-link {
+  text-decoration: none;
+  display: block;
+}
